@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040423
+# Name: SRI RAM M
+# Date: 01.12.2026
 
 
 # AIM:
@@ -38,6 +38,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/c04dcf3d-800b-4d21-b4ac-30302ebba908" />
 
 
 
@@ -57,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/bb560230-52ce-46d1-ac48-5ef08011cbd3" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -65,6 +67,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/48e21229-7440-4d8c-9d94-ce4ace69c18d" />
 
 
 
@@ -78,6 +81,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/076270e3-cd8b-4112-ad13-b2e786dfa605" />
 
 
 
@@ -96,6 +100,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="1902" height="1122" alt="image" src="https://github.com/user-attachments/assets/08449be9-02f6-48e8-a356-739ac0e0d55f" />
 
 
 
@@ -117,6 +122,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/1bcc6197-68f4-44d0-8f1f-29108241c0ed" />
 
 
 
